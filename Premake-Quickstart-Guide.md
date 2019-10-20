@@ -60,6 +60,6 @@ On Windows, it can be a bit more involved. Let's say you download [Premake4](htt
         └── README.md
         ...
 
-Thus, you need to open your "tools" folder in Powershell (hold shift and right click in file explorer, then select "open in powershell" should do the trick), and then you need to run "..\..\premake4.exe vs2013" for example, to generate Visual Studio 2013 files. These project files should be ready to compile and do development work with, assuming the last person set the project up properly.
+Thus, you need to open your "tools" folder in Powershell (hold shift and right click in file explorer, then select "open in powershell" should do the trick), and then you need to run `..\..\premake4.exe vs2013` for example, to generate Visual Studio 2013 files. These project files should be ready to compile and do development work with, assuming the last person set the project up properly.
 
 Alternatively, you can simply add premake4.exe to a folder of your choosing and edit your environment variables to have it included in your path, so you only need to run "premake4 vs2013" or similar.
