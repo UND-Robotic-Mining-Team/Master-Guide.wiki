@@ -41,6 +41,7 @@ As you can see, it's somewhat reasonably simple. Note that this configuration as
     ├── build                   # Compiled files (alternatively `dist`)
     ├── docs                    # Documentation files (alternatively `doc`)
     ├── src                     # Source files (alternatively `lib` or `app`)
+    ├── include                 # Header files
     ├── test                    # Automated tests (alternatively `spec` or `tests`)
     ├── tools                   # Tools and utilities (premake4.lua should be in here)
     ├── LICENSE
