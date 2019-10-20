@@ -3,7 +3,7 @@ Premake is an awesome tool based on Lua which lets you configure your projects t
 Here's a sample Premake file to start with:
 
 
-`
+``
 #!lua
 
 solution "rover-control"
@@ -32,7 +32,7 @@ solution "rover-control"
          defines { "NDEBUG" }
          flags { "Optimize" }
          targetdir "../build/Release"
-`
+``
 As you can see, it's somewhat reasonably simple. Note that this configuration assumes the following folder structure.
 
 ## Project Organization
