@@ -1,6 +1,6 @@
 TODO
 
-Use Markdown Table Generator to have a table similar to the following show info:
+Use [Markdown Table Generator](https://www.tablesgenerator.com/markdown_tables) to have a table similar to the following show info:
 
 |  Dependency Name | Is available on Ubuntu? (Y/N) | Is Maintained?      | Source Link (Github/etc) | Other Notes                               |
 |------------------|-------------------------------|---------------------|--------------------------|-------------------------------------------|
